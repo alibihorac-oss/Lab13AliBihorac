@@ -15,7 +15,7 @@ class HolidaysTest extends TestCase
         ]];
 
         $this->assertSame(
-            [['date' => '2027-01-02', 'name' => "New Year's Day", 'localName' => 'Nova godina']],
+            [['date' => '2027-01-01', 'name' => "New Year's Day", 'localName' => 'Nova godina']],
             Holidays::summarize($raw)
         );
     }
