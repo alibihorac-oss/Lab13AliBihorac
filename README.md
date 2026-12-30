@@ -1,22 +1,16 @@
-# <Your app name>
+![CI](https://github.com/alibihorac-oss/Lab13AliBihorac/actions/workflows/ci.yml/badge.svg)
 
-![CI](https://github.com/<your-username>/<your-repo>/actions/workflows/ci.yml/badge.svg)
+# Public Holidays
 
-**Live:** https://<your-app>.up.railway.app   <!-- or https://<your-app>.onrender.com -->
+**Live app:** https://lab13alibihorac.onrender.com
 
-One or two sentences: what the app shows and which public API it uses.
+Clisk on a country and year to see their publik holiday. Page is calling my own endpoint (`api/holidays.php`), and it gets data from Nager.Date API.
 
-## Run it locally
+## Endpoints
 
-```bash
-composer install
-php -S localhost:8000 -t public      # open http://localhost:8000
-vendor/bin/phpunit                   # the unit tests
-```
+- `GET api/holidays.php?country=BA&year=2027` - holidays as JSON
+- `GET api/health.php` - status and the live commit
 
-## How it is deployed
+## Red run that isn't deployed
 
-- GitHub Actions (`.github/workflows/ci.yml`) runs the tests on every push to `main` and on every pull request.
-- <Railway | Render> builds the `Dockerfile` and deploys `main` only after the CI checks are green
-  (Railway: *Wait for CI* · Render: *Auto-Deploy: After CI Checks Pass*).
-- `/api/health.php` shows which commit is live.
+https://github.com/alibihorac-oss/Lab13AliBihorac/actions/runs/52774888510
